@@ -1,0 +1,31 @@
+name: gemini_chat_app_tutorial
+description: "Plant Scan AI - identify diseases in maize, soybean and cassava leaves using Gemini."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.2 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^2.0.0
+  flutter_gemini: ^3.0.0
+  image_picker: ^1.0.7
+  connectivity_plus: ^7.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.1
+  flutter_lints: ^5.0.0
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon1.png"
+  adaptive_icon_foreground: "assets/icon2.png"
+
+flutter:
+  uses-material-design: true
